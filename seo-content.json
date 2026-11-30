@@ -1,0 +1,69 @@
+{
+  "origin": "https://carparkingnearme.pages.dev",
+  "siteName": "Car Parking Near Me",
+  "slug": "parking-location-and-fee-checklist",
+  "categoryLabel": "car parking facility",
+  "kicker": "Parking and arrival planning",
+  "title": "Finding Car Parking Near You: Fees, Entry Rules, Safety and Accessibility Checks",
+  "description": "Plan a parking stop with checks for vehicle height, entry, fees, payment methods, opening hours, security and accessible parking.",
+  "intro": "A parking map pin may identify a lot or building entrance, but it does not guarantee a free space or live availability. Check access from your direction, vehicle restrictions, fees and the method of payment before relying on a location for an appointment or event.",
+  "guideCardTitle": "Parking guide: fees, vehicle access and facility checks",
+  "guideCardDescription": "Compare nearby parking options and avoid surprises at the entry gate.",
+  "sections": [
+    {
+      "heading": "Verify entrance, vehicle restrictions and availability",
+      "body": "Parking facilities may have separate entry and exit gates, height limits, vehicle categories and time-based access rules. A pin can mark the centre of a site rather than the actual entrance. Check the entry road, restrictions for SUVs or larger vehicles and whether spaces can be reserved or are first-come, first-served.",
+      "points": [
+        "Confirm the exact entrance and approach road.",
+        "Check height, length and vehicle category limits.",
+        "Ask whether spaces are reserved or subject to availability.",
+        "Look for separate two-wheeler, car and accessible bays."
+      ]
+    },
+    {
+      "heading": "Compare fees and payment terms",
+      "body": "Parking prices can be hourly, flat-rate, overnight or event-based. Ask whether the fee changes after a grace period and whether overnight parking is permitted. Check accepted payment methods and keep the entry ticket or digital receipt until you exit.",
+      "points": [
+        "Confirm the rate and billing interval before entering.",
+        "Ask about overnight, lost-ticket and event charges.",
+        "Check whether cash, card or UPI payment is accepted.",
+        "Keep the ticket or digital payment confirmation."
+      ]
+    },
+    {
+      "heading": "Check safety and accessibility",
+      "body": "For a long stay, consider lighting, staffed entry, CCTV information, barriers and pedestrian routes. Do not leave valuables visible inside the vehicle. If accessible parking is needed, confirm the bay location and path to the building instead of assuming it is near the entrance.",
+      "points": [
+        "Choose a well-lit and authorised parking area.",
+        "Lock the vehicle and keep valuables out of sight.",
+        "Check pedestrian access and accessible routes.",
+        "Photograph the bay number or level to find the car later."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a parking directory show live empty spaces?",
+      "a": "Not unless a facility supplies a live availability feed. A general map listing does not confirm space availability; call or check the operator's official channel."
+    },
+    {
+      "q": "How do I compare parking charges?",
+      "a": "Ask for the time interval, grace period, overnight rate, event pricing and lost-ticket fee. Keep the payment receipt until you exit."
+    },
+    {
+      "q": "How can I confirm parking for a larger vehicle?",
+      "a": "Check height and vehicle category restrictions and confirm the entrance with the operator before travelling."
+    },
+    {
+      "q": "What should I do if a parking fee differs from the posted rate?",
+      "a": "Keep the entry ticket or receipt, ask the operator for the tariff explanation and use the facility's official complaint channel if the issue remains unresolved."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Department of Consumer Affairs",
+      "url": "https://consumeraffairs.nic.in/",
+      "note": "Consumer information and grievance resources."
+    }
+  ]
+}
