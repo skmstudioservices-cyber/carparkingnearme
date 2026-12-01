@@ -65,5 +65,66 @@
       "url": "https://consumeraffairs.nic.in/",
       "note": "Consumer information and grievance resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "car-park-entry-fees-security-and-accessibility",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "car parking facility",
+      "title": "Choosing a Car Park: Entry, Fees, Security and Accessible Parking Checks",
+      "description": "A practical guide to checking car-park access, fee information, vehicle restrictions, security and accessible parking before arriving.",
+      "intro": "A nearby parking pin does not confirm that a space is available, that the facility is open or that your vehicle can enter. Check the entrance, posted rules and current terms with the operator, particularly near stations, airports, hospitals and busy commercial areas.",
+      "sections": [
+        {
+          "heading": "Confirm the entrance and vehicle restrictions",
+          "body": "Parking facilities may have separate entrances and exits, height limits, vehicle-type rules or one-way circulation. A map point can mark the centre of a lot rather than the entrance. Check the road approach and signs before turning, and do not block traffic while deciding where to park.",
+          "points": [
+            "Confirm the actual entry gate and approach direction.",
+            "Check height, vehicle-type and time restrictions on posted signs.",
+            "Avoid stopping in a live lane to inspect a parking entrance."
+          ]
+        },
+        {
+          "heading": "Check fees and payment conditions",
+          "body": "Rates can vary by duration, vehicle type, day and operator. Some facilities use minimum charges, hourly slabs or digital payment. Do not rely on old online prices: read the current board or ask the attendant before entering, and retain the ticket or digital receipt.",
+          "points": [
+            "Check the displayed rate and any minimum charge before entry.",
+            "Ask about overnight, lost-ticket and re-entry rules if relevant.",
+            "Keep the ticket or payment proof until you leave."
+          ]
+        },
+        {
+          "heading": "Choose a safe and suitable space",
+          "body": "Use marked bays and follow the operator's instructions. If you need accessible parking, confirm that the facility provides a designated space and an accessible route to the destination. Lock the vehicle, take valuables with you and note the level, row or nearby landmark to find the car later.",
+          "points": [
+            "Use marked bays and do not block ramps or emergency access.",
+            "Confirm the accessible route from the parking space to the building.",
+            "Keep valuables out of view and remember the parking location."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a car-park map listing show real-time availability?",
+          "a": "Usually not. Space availability changes quickly; call the operator or check its official live system where one is provided."
+        },
+        {
+          "q": "Can parking fees be different from an online listing?",
+          "a": "Yes. Fees and rules can change by duration, date and vehicle type. Check the rate board or operator before entering."
+        },
+        {
+          "q": "How can I confirm accessible parking?",
+          "a": "Ask the operator about designated bays, step-free routes and lift access. A map pin alone cannot confirm these facilities."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs",
+          "url": "https://consumeraffairs.nic.in/",
+          "note": "Consumer information and grievance resources."
+        }
+      ]
+    }
   ]
 }
